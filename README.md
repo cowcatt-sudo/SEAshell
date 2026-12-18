@@ -6,6 +6,8 @@
 
 > A FinalShell-style desktop SSH / SFTP client built for [Teleport](https://goteleport.com/) clusters, powered by **Rust + Tauri 2 + russh + React + xterm.js**.
 
+![SEAshell 主界面](docs/screenshots/main.png)
+
 **SEAshell** 是一个面向 Teleport 集群的 FinalShell 风格 Windows 桌面 SSH 客户端。它基于单进程 Rust（`russh` + `russh-sftp`）与 Tauri 2 构建，复用单条 SSH 连接同时驱动多标签终端、实时系统监控面板与 SFTP 文件管理，界面紧凑高效，适合多节点日常运维。
 
 ---
@@ -39,12 +41,6 @@
 ## 下载
 
 前往 [GitHub Releases](https://github.com/cowcatt-sudo/SEAshell/releases/latest) 下载最新的 Windows x64 NSIS 安装包。
-
----
-
-## 界面截图
-
-截图待补充（当前截图含内部节点信息，整理后上传）。
 
 ---
 
