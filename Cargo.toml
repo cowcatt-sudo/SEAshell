@@ -5,5 +5,9 @@ members = [
     "src-tauri",
 ]
 
+[workspace.package]
+license = "MIT"
+repository = "https://github.com/cowcatt-sudo/SEAshell"
+
 [patch.crates-io]
 russh = { path = "patches/russh" }

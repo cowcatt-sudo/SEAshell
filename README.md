@@ -1,5 +1,9 @@
 # SEAshell
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Latest Release](https://img.shields.io/github/v/release/cowcatt-sudo/SEAshell)](https://github.com/cowcatt-sudo/SEAshell/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6.svg)](https://github.com/cowcatt-sudo/SEAshell/releases/latest)
+
 > A FinalShell-style desktop SSH / SFTP client built for [Teleport](https://goteleport.com/) clusters, powered by **Rust + Tauri 2 + russh + React + xterm.js**.
 
 **SEAshell** 是一个面向 Teleport 集群的 FinalShell 风格 Windows 桌面 SSH 客户端。它基于单进程 Rust（`russh` + `russh-sftp`）与 Tauri 2 构建，复用单条 SSH 连接同时驱动多标签终端、实时系统监控面板与 SFTP 文件管理，界面紧凑高效，适合多节点日常运维。
@@ -32,13 +36,15 @@
 
 ---
 
+## 下载
+
+前往 [GitHub Releases](https://github.com/cowcatt-sudo/SEAshell/releases/latest) 下载最新的 Windows x64 NSIS 安装包。
+
+---
+
 ## 界面截图
 
-> 截图请放置在 `docs/screenshots/` 目录中。
-
-- 主界面（节点树 + 终端 + 监控面板）：`docs/screenshots/main.png`
-- 系统详情视图：`docs/screenshots/system-details.png`
-- SFTP 文件管理与内置编辑器：`docs/screenshots/file-manager.png`
+截图待补充（当前截图含内部节点信息，整理后上传）。
 
 ---
 

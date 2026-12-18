@@ -6,7 +6,14 @@
   "description": "SEAshell - FinalShell-style Teleport SSH/SFTP desktop client (Tauri 2 + Rust)",
   "author": "SEAshell contributors",
   "license": "MIT",
-  "repository": "",
+  "homepage": "https://github.com/cowcatt-sudo/SEAshell",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cowcatt-sudo/SEAshell.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cowcatt-sudo/SEAshell/issues"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
