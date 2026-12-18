@@ -1,0 +1,49 @@
+[package]
+name = "tshell-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+authors = ["SEAshell contributors"]
+description = "Core Teleport SSH, monitoring, and SFTP library for SEAshell"
+license = "MIT"
+repository = ""
+
+[lib]
+name = "tshell_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "demo"
+path = "src/bin/demo.rs"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+dirs = "5"
+russh = { version = "0.66", default-features = false, features = [
+    "ring",
+    "flate2",
+    "cipher-aes-cbc",
+    "cipher-aes-ctr",
+    "cipher-aes-gcm",
+    "kex-dh",
+    "kex-ecdh",
+    "kex-mlkem",
+    "kex-mlkem-nistp",
+    "key-ecdsa",
+    "key-mldsa",
+    "key-rsa",
+    "key-encryption",
+    "hash-sha1",
+] }
+russh-sftp = "4.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["full"] }
+tokio-util = "0.7"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[dev-dependencies]
+rand = "0.10"

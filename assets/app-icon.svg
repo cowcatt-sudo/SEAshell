@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="sea-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b3d91"/>
+      <stop offset="100%" stop-color="#1ca7c9"/>
+    </linearGradient>
+  </defs>
+  <!-- 圆角方形深海渐变底 -->
+  <rect x="0" y="0" width="256" height="256" rx="56" ry="56" fill="url(#sea-bg)"/>
+  <!-- SSH 终端提示符 >_（粗体高对比，16x16 / 32x32 清晰可辨） -->
+  <path
+    d="M58 66 L116 106 L58 146"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="24"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <line
+    x1="132"
+    y1="146"
+    x2="196"
+    y2="146"
+    stroke="#d8f6ff"
+    stroke-width="24"
+    stroke-linecap="round"
+  />
+  <!-- 底部两道简洁青白海浪（占底部约 28%，不压住 >_） -->
+  <path
+    fill="#9fe3f0"
+    d="M28 190c20-11 40-11 60 0s40 11 60 0 40-11 60 0c9 5 16 7 20 7v18c-8 0-17-3-27-9-15-8-31-8-46 0s-40 11-60 0-31-8-46 0c-9 5-16 9-21 9v-25z"
+  />
+  <path
+    fill="#9fe3f0"
+    opacity="0.78"
+    d="M44 220c18-9 36-9 54 0s36 9 54 0 36-9 54 0c4 2 7 3 8 3v13c-6 0-11-2-17-5-13-7-26-7-39 0s-36 9-54 0-26-7-39 0c-6 3-13 5-21 5v-16z"
+  />
+</svg>

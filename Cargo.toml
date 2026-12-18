@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/tshell-core",
+    "src-tauri",
+]
+
+[patch.crates-io]
+russh = { path = "patches/russh" }
