@@ -77,7 +77,7 @@
 | 运行时 | Microsoft Edge WebView2 Runtime（Windows 11 默认内置） |
 | Teleport 客户端 | Teleport Connect（自动探测内置 `tsh.exe`，也支持 `PATH` 中的 `tsh`） |
 
-## 🛠️ 从源码构建
+## 🔧 从源码构建
 
 **环境要求**
 
@@ -122,7 +122,7 @@ A：SEAshell 复用 `tsh proxy ssh` 建立隧道（并注入 `TELEPORT_TLS_ROUTI
 **Q：Windows 安装时提示「未知发布者」怎么办？**
 A：个人开源项目目前未购买代码签名证书，SmartScreen 可能会弹出提示。可在对应版本的 [Release 页面](https://github.com/cowcatt-sudo/SEAshell/releases/latest) 核对安装包 SHA256 校验值，或直接从源码自行构建。
 
-## 🗺️ 路线图
+## 🧭 路线图
 
 - [x] Teleport 节点树（动态标签、IP 滚动、搜索/筛选/分组/星标）
 - [x] 多标签 SSH 终端（xterm.js 二进制通道、自动重连与会话恢复）
